@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c99ea102-b04d-4144-8eae-da4416e90404">
+  <producedTypes>
+    <objectType typeId="63e1f9c5-1bc1-4fef-951a-ae300006c99e" valueTypeId="cf8b05bd-1954-42e1-92f0-e3804dd91498"/>
+    <refType typeId="25edac5a-15d7-4745-9acd-9685db762168" valueTypeId="a2aea69b-9802-4f6f-9884-efbad631d5ab"/>
+    <selectionType typeId="6abb5e45-ad96-4fad-8ef0-06b76db5f03b" valueTypeId="c1d65427-6bc6-4d7f-971c-e89f29764a08"/>
+    <listType typeId="42a0d43f-d019-44e9-94c1-06c253baf3a3" valueTypeId="10cddc92-5e92-471a-b9f2-5517c9462693"/>
+    <managerType typeId="bb4f6567-a036-4f42-953f-bdedd546deee" valueTypeId="9e6b3b74-bd35-4e13-918e-6ea15dc4f34f"/>
+  </producedTypes>
+  <name>Задача</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задача</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Задача.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>5</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <numberPeriodicity>Year</numberPeriodicity>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
